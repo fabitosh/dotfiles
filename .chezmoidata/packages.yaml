@@ -71,6 +71,7 @@ packages:
       - navigator # zsa voyager trackpad compagnion app
       - obsidian
       - opencode-desktop  # LLM Harness
+      - openlogi # local-first Logitech Options+ alt
       - philips-hue-sync
       - raindropio # bookmarks
       - raycast
