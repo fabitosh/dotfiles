@@ -76,6 +76,7 @@ packages:
       - raindropio # bookmarks
       - raycast
       - rescuetime
+      - rex-app  # Terminal Multiplexer
       - shottr
       - signal
       - tailscale-app
