@@ -5,4 +5,9 @@ gui:
       'Fabio Meier': 'magenta'
 git:
   diffRenderers:
-    - command: "delta --dark --paging=never"
+    - name: "delta (smart hunk)"
+      command: "delta --dark --paging=never --side-by-side=hunk"
+    - name: "delta (full width)"
+      command: "delta --dark --paging=never --features=-side-by-side --line-numbers"
+    - name: "delta (always side-by-side)"
+      command: "delta --dark --paging=never --side-by-side"
