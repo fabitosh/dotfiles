@@ -54,6 +54,7 @@ packages:
       - claude  # Desktop App
       - claude-code # CLI binary
       - drawio
+      - fastmail # Desktop Client
       - firefox
       - font-fira-mono-nerd-font
       - font-jetbrains-mono-nerd-font
