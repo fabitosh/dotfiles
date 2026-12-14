@@ -34,7 +34,6 @@ packages:
       - rga
       - ripgrep
       - sheldon # toml zsh plugin manager replacing oh-my-zsh
-      - tailscale # Peer-to-Peer VPN
       - tlrc # tldr pages
       - uv
       - xh
