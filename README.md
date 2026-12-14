@@ -50,9 +50,9 @@ Don't edit the file directly! chezmoi will not track those changes.
 1. `chezmoi edit .crazyconfig`
 2. `chezmoi apply`
 
-### Homebrew Cask Removal
+### Homebrew Brew/Cask Uninstall
 
-Removed packages and casks in the dotfiles repo do not get uninstalled on `chezmoi apply`.
+Removed lines from [packages.yaml](.chezmoidata/packages.yaml) do not get uninstalled on `chezmoi apply`.
 
 To preview potential uninstall:
 
