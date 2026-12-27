@@ -28,6 +28,7 @@ packages:
       - mono  # for building .NET projects on mac (unity)
       - neovim
       - nmap # network scanner
+      - ollama # local LLM
       - pipx
       - poppler  # pdf preview in yazi and pdf utilities
       - rga
