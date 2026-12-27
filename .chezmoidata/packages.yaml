@@ -47,12 +47,12 @@ packages:
       - android-file-transfer # delete routes from garmin watch
       - antigravity-cli # Goolge Terminal Coding Agent. `agy` for usage 
       - nikitabobko/tap/aerospace  # window manager
-      - balenaetcher # flash os images to usb-drive
       - betterdisplay # extended (external) display settings
       - bitwarden
       - claude  # Desktop App
       - claude-code # CLI binary
       - drawio
+      - etcher # flash os images to usb-drive
       - fastmail # Desktop Client
       - firefox
       - font-fira-mono-nerd-font
