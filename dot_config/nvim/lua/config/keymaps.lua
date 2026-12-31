@@ -15,3 +15,14 @@ map("n", "<leader>Y", '"+yg_', { desc = "Yank to line end to clipboard" })
 -- Paste from system clipboard
 map({ "n", "v" }, "<leader>p", '"+p', { desc = "Paste from clipboard" })
 map({ "n", "v" }, "<leader>P", '"+P', { desc = "Paste from clipboard (before)" })
+
+-- Toggle gentle auto-save (FocusLost / BufLeave)
+Snacks.toggle({
+  name = "Auto Save",
+  get = function()
+    return vim.g.autosave_enabled ~= false
+  end,
+  set = function(state)
+    vim.g.autosave_enabled = state
+  end,
+}):map("<leader>uv")
